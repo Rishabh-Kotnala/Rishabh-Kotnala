@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="t">
+  <title id="t">Rishabh Kotnala. Targeting AI Engineer, ML Engineer, Data Analyst and SDE roles.</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#131c35"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sans { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'SFMono-Regular', Consolas, Menlo, monospace; }
+    .role { font-size: 24px; fill: #e2e8f0; opacity: 0; animation: cycle 10s infinite both; }
+    .r0 { opacity: 1; }
+    .cur { fill: #38bdf8; animation: blink 1s steps(1) infinite; }
+    .edge { stroke: #5b7fd6; stroke-width: 2; fill: none; stroke-dasharray: 6 8; animation: flow 1.2s linear infinite; }
+    .halo { fill: none; stroke: #38bdf8; transform-box: fill-box; transform-origin: center; animation: pulse 2.4s ease-out infinite; opacity: 0; }
+    .label { font-size: 13px; fill: #e2e8f0; text-anchor: middle; letter-spacing: 1px; }
+    @keyframes cycle { 0% {opacity:0; transform:translateY(8px)} 3%,22% {opacity:1; transform:translateY(0)} 25%,100% {opacity:0; transform:translateY(-8px)} }
+    @keyframes blink { 50% { opacity: 0; } }
+    @keyframes flow { to { stroke-dashoffset: -28; } }
+    @keyframes pulse { 0% {opacity:.7; transform:scale(1)} 100% {opacity:0; transform:scale(1.5)} }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+  <text class="mono" x="70" y="82" font-size="16" fill="#38bdf8">Hello, I'm</text>
+  <text class="sans" x="66" y="142" font-size="58" font-weight="700" fill="#f8fafc">Rishabh Kotnala</text>
+  <rect x="70" y="164" width="120" height="4" rx="2" fill="url(#accent)"/>
+  <text class="mono" x="70" y="216" font-size="24" fill="#94a3b8">target &gt;</text>
+    <text class="mono role r0" x="212" y="216" style="animation-delay:0.0s">AI Engineer<tspan class="cur">_</tspan></text>
+    <text class="mono role r1" x="212" y="216" style="animation-delay:2.5s">ML Engineer<tspan class="cur">_</tspan></text>
+    <text class="mono role r2" x="212" y="216" style="animation-delay:5.0s">Data Analyst<tspan class="cur">_</tspan></text>
+    <text class="mono role r3" x="212" y="216" style="animation-delay:7.5s">Software Development Engineer<tspan class="cur">_</tspan></text>
+  <text class="sans" x="70" y="264" font-size="17" fill="#94a3b8">Generative AI · Agentic AI · ML · Data Analysis  |  Delhi, India</text>
+  <g fill="#7dd3fc">
+    <circle cx="693" cy="97" r="1.4" opacity=".15"><animate attributeName="opacity" values=".1;.8;.1" dur="3.2s" repeatCount="indefinite"/></circle>
+    <circle cx="128" cy="57" r="1.4" opacity=".15"><animate attributeName="opacity" values=".1;.8;.1" dur="4.5s" repeatCount="indefinite"/></circle>
+    <circle cx="222" cy="207" r="1.4" opacity=".15"><animate attributeName="opacity" values=".1;.8;.1" dur="3.7s" repeatCount="indefinite"/></circle>
+    <circle cx="1069" cy="129" r="1.4" opacity=".15"><animate attributeName="opacity" values=".1;.8;.1" dur="2.1s" repeatCount="indefinite"/></circle>
+    <circle cx="918" cy="234" r="1.4" opacity=".15"><animate attributeName="opacity" values=".1;.8;.1" dur="2.2s" repeatCount="indefinite"/></circle>
+    <circle cx="215" cy="237" r="1.4" opacity=".15"><animate attributeName="opacity" values=".1;.8;.1" dur="2.2s" repeatCount="indefinite"/></circle>
+    <circle cx="283" cy="134" r="1.4" opacity=".15"><animate attributeName="opacity" values=".1;.8;.1" dur="3.9s" repeatCount="indefinite"/></circle>
+    <circle cx="156" cy="223" r="1.4" opacity=".15"><animate attributeName="opacity" values=".1;.8;.1" dur="2.1s" repeatCount="indefinite"/></circle>
+    <circle cx="482" cy="43" r="1.4" opacity=".15"><animate attributeName="opacity" values=".1;.8;.1" dur="3.7s" repeatCount="indefinite"/></circle>
+    <circle cx="302" cy="168" r="1.4" opacity=".15"><animate attributeName="opacity" values=".1;.8;.1" dur="3.3s" repeatCount="indefinite"/></circle>
+    <circle cx="1137" cy="80" r="1.4" opacity=".15"><animate attributeName="opacity" values=".1;.8;.1" dur="3.7s" repeatCount="indefinite"/></circle>
+    <circle cx="400" cy="72" r="1.4" opacity=".15"><animate attributeName="opacity" values=".1;.8;.1" dur="3.7s" repeatCount="indefinite"/></circle>
+    <circle cx="414" cy="210" r="1.4" opacity=".15"><animate attributeName="opacity" values=".1;.8;.1" dur="2.3s" repeatCount="indefinite"/></circle>
+    <circle cx="158" cy="50" r="1.4" opacity=".15"><animate attributeName="opacity" values=".1;.8;.1" dur="3.9s" repeatCount="indefinite"/></circle>
+    <circle cx="1046" cy="292" r="1.4" opacity=".15"><animate attributeName="opacity" values=".1;.8;.1" dur="3.3s" repeatCount="indefinite"/></circle>
+    <circle cx="673" cy="258" r="1.4" opacity=".15"><animate attributeName="opacity" values=".1;.8;.1" dur="3.8s" repeatCount="indefinite"/></circle>
+    <circle cx="958" cy="205" r="1.4" opacity=".15"><animate attributeName="opacity" values=".1;.8;.1" dur="2.9s" repeatCount="indefinite"/></circle>
+    <circle cx="398" cy="144" r="1.4" opacity=".15"><animate attributeName="opacity" values=".1;.8;.1" dur="2.2s" repeatCount="indefinite"/></circle>
+    <circle cx="644" cy="288" r="1.4" opacity=".15"><animate attributeName="opacity" values=".1;.8;.1" dur="3.5s" repeatCount="indefinite"/></circle>
+    <circle cx="733" cy="249" r="1.4" opacity=".15"><animate attributeName="opacity" values=".1;.8;.1" dur="2.9s" repeatCount="indefinite"/></circle>
+    <circle cx="179" cy="80" r="1.4" opacity=".15"><animate attributeName="opacity" values=".1;.8;.1" dur="3.5s" repeatCount="indefinite"/></circle>
+    <circle cx="367" cy="195" r="1.4" opacity=".15"><animate attributeName="opacity" values=".1;.8;.1" dur="2.5s" repeatCount="indefinite"/></circle>
+    <circle cx="1031" cy="235" r="1.4" opacity=".15"><animate attributeName="opacity" values=".1;.8;.1" dur="2.1s" repeatCount="indefinite"/></circle>
+    <circle cx="188" cy="180" r="1.4" opacity=".15"><animate attributeName="opacity" values=".1;.8;.1" dur="3.0s" repeatCount="indefinite"/></circle>
+    <circle cx="747" cy="274" r="1.4" opacity=".15"><animate attributeName="opacity" values=".1;.8;.1" dur="3.7s" repeatCount="indefinite"/></circle>
+    <circle cx="964" cy="55" r="1.4" opacity=".15"><animate attributeName="opacity" values=".1;.8;.1" dur="4.5s" repeatCount="indefinite"/></circle>
+    <circle cx="582" cy="262" r="1.4" opacity=".15"><animate attributeName="opacity" values=".1;.8;.1" dur="4.1s" repeatCount="indefinite"/></circle>
+    <circle cx="163" cy="51" r="1.4" opacity=".15"><animate attributeName="opacity" values=".1;.8;.1" dur="4.2s" repeatCount="indefinite"/></circle>
+    <circle cx="664" cy="248" r="1.4" opacity=".15"><animate attributeName="opacity" values=".1;.8;.1" dur="2.9s" repeatCount="indefinite"/></circle>
+    <circle cx="820" cy="197" r="1.4" opacity=".15"><animate attributeName="opacity" values=".1;.8;.1" dur="2.1s" repeatCount="indefinite"/></circle>
+    <circle cx="975" cy="201" r="1.4" opacity=".15"><animate attributeName="opacity" values=".1;.8;.1" dur="2.5s" repeatCount="indefinite"/></circle>
+    <circle cx="269" cy="272" r="1.4" opacity=".15"><animate attributeName="opacity" values=".1;.8;.1" dur="2.2s" repeatCount="indefinite"/></circle>
+    <circle cx="618" cy="86" r="1.4" opacity=".15"><animate attributeName="opacity" values=".1;.8;.1" dur="4.2s" repeatCount="indefinite"/></circle>
+    <circle cx="844" cy="220" r="1.4" opacity=".15"><animate attributeName="opacity" values=".1;.8;.1" dur="4.8s" repeatCount="indefinite"/></circle>
+    <circle cx="1046" cy="61" r="1.4" opacity=".15"><animate attributeName="opacity" values=".1;.8;.1" dur="2.5s" repeatCount="indefinite"/></circle>
+    <circle cx="852" cy="162" r="1.4" opacity=".15"><animate attributeName="opacity" values=".1;.8;.1" dur="4.7s" repeatCount="indefinite"/></circle>
+    <circle cx="911" cy="162" r="1.4" opacity=".15"><animate attributeName="opacity" values=".1;.8;.1" dur="4.1s" repeatCount="indefinite"/></circle>
+    <circle cx="764" cy="214" r="1.4" opacity=".15"><animate attributeName="opacity" values=".1;.8;.1" dur="4.9s" repeatCount="indefinite"/></circle>
+    <circle cx="339" cy="62" r="1.4" opacity=".15"><animate attributeName="opacity" values=".1;.8;.1" dur="2.5s" repeatCount="indefinite"/></circle>
+    <circle cx="505" cy="139" r="1.4" opacity=".15"><animate attributeName="opacity" values=".1;.8;.1" dur="2.0s" repeatCount="indefinite"/></circle>
+  </g>
+  <g>
+    <path class="edge" d="M850 160 L975 90"/>
+    <path class="edge" d="M850 160 L975 230"/>
+    <path class="edge" d="M975 90 L1105 160"/>
+    <path class="edge" d="M975 230 L1105 160"/>
+    <circle class="halo" cx="850" cy="160" r="36" style="animation-delay:0.0s"/>
+    <circle cx="850" cy="160" r="36" fill="#111a2e" stroke="url(#accent)" stroke-width="2"/>
+    <text class="mono label" x="850" y="165">DATA</text>
+    <circle class="halo" cx="975" cy="90" r="36" style="animation-delay:0.6s"/>
+    <circle cx="975" cy="90" r="36" fill="#111a2e" stroke="url(#accent)" stroke-width="2"/>
+    <text class="mono label" x="975" y="95">RAG</text>
+    <circle class="halo" cx="975" cy="230" r="36" style="animation-delay:1.2s"/>
+    <circle cx="975" cy="230" r="36" fill="#111a2e" stroke="url(#accent)" stroke-width="2"/>
+    <text class="mono label" x="975" y="235">LLM</text>
+    <circle class="halo" cx="1105" cy="160" r="36" style="animation-delay:1.7999999999999998s"/>
+    <circle cx="1105" cy="160" r="36" fill="#111a2e" stroke="url(#accent)" stroke-width="2"/>
+    <text class="mono label" x="1105" y="165">AGENT</text>
+    <circle r="4" fill="#f0abfc"><animateMotion dur="2.4s" begin="-0.0s" repeatCount="indefinite" path="M884 141 L941 109"/></circle>
+    <circle r="4" fill="#f0abfc"><animateMotion dur="2.4s" begin="-0.6s" repeatCount="indefinite" path="M884 179 L941 211"/></circle>
+    <circle r="4" fill="#f0abfc"><animateMotion dur="2.4s" begin="-1.2s" repeatCount="indefinite" path="M1010 109 L1070 141"/></circle>
+    <circle r="4" fill="#f0abfc"><animateMotion dur="2.4s" begin="-1.7999999999999998s" repeatCount="indefinite" path="M1010 211 L1070 179"/></circle>
+  </g>
+</svg>
