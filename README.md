@@ -52,8 +52,3 @@
   <source media="(max-width: 600px)" srcset="./assets/closing-mobile.svg">
   <img src="./assets/closing.svg" alt="Open to AI Engineer, ML Engineer, Data Analyst and SDE roles" width="100%">
 </picture>
-
-<div align="center">
-<a href="https://www.linkedin.com/in/rishabh-kotnala"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" width="180"></a>&nbsp;
-<a href="mailto:rishabhkotnala89@gmail.com"><img src="./assets/btn-email.svg" alt="Email" width="180"></a>
-</div>
